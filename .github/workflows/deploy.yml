@@ -1,0 +1,12 @@
+PORTFOLIO/
+│
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+│
+├── public/
+├── src/
+├── package.json
+├── vite.config.js
+├── index.html
+└── README.md
