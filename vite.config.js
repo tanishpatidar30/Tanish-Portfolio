@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: '/Tanish-portfolio/',
+  base: '/Tanish-Portfolio/',
   build: {
     rollupOptions: {
       output: {
